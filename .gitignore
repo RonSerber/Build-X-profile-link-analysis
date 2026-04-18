@@ -1,0 +1,6 @@
+node_modules/
+.env
+session-cookies.json
+data/
+npm-debug.log
+.claude/
